@@ -2,16 +2,16 @@ import styles from "../_styles/marketing.module.css";
 
 const STATS = [
   {
-    figure: "$0",
-    body: "To install, with no monthly fee on the free tier. A quiet February costs you nothing at all.",
+    figure: "Per guest",
+    body: "Every attendee gets their own ticket and code, not one code per order.",
   },
   {
     figure: "Offline",
     body: "Scan at the gate with no signal. Conflicts reconcile when the phone finds a bar again.",
   },
   {
-    figure: "Refunds",
-    body: "Are never billed. We charge on captured revenue, net of refunds, excluding shipping and tax.",
+    figure: "One pass",
+    body: "Cancel a date and notify, move or refund every attendee from one screen.",
   },
   {
     figure: "Zero",

@@ -8,7 +8,7 @@ export function InstallCta() {
         <div>
           <h2 className={styles.ctaTitle}>Spend Saturday hosting.</h2>
           <p className={styles.ctaLede}>
-            Install free, publish one event, and let it run itself for a
+            Install it, publish one event, and let it run itself for a
             weekend. If anything at the gate needs you to intervene, we want to
             hear about it.
           </p>
@@ -20,9 +20,6 @@ export function InstallCta() {
           <a href="mailto:hello@bookevents.app" className={styles.ctaSecondary}>
             Talk to us first
           </a>
-          <p className={styles.ctaNote}>
-            Free to install. No monthly fee to start.
-          </p>
         </div>
       </div>
     </section>

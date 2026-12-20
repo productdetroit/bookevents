@@ -41,14 +41,14 @@ export function Features() {
   return (
     <section id="features" className={styles.section}>
       <p className={`${styles.eyebrow} ${styles.sectionHead}`}>
-        Everything in every plan
+        What it does
       </p>
       <h2 className={styles.featuresTitle}>
         The unglamorous parts, done properly.
       </h2>
       <p className={styles.featuresLede}>
-        Nothing is gated. Every feature below is on every tier, including the
-        free one. Paying us lowers your rate; it does not raise your ceiling.
+        Every feature below works in the app today. Anything still being
+        built is on the roadmap, not here.
       </p>
 
       <div className={styles.featureGrid}>

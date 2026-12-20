@@ -28,12 +28,9 @@ export function Hero() {
           <a href={INSTALL_URL} className={styles.btnPrimary}>
             Install on Shopify
           </a>
-          <a href="#pricing" className={styles.btnGhost}>
-            See pricing
+          <a href="#features" className={styles.btnGhost}>
+            See what it does
           </a>
-          <span className={styles.heroNote}>
-            Free to install. You pay only when you sell.
-          </span>
         </div>
       </div>
 
