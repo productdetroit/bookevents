@@ -49,9 +49,10 @@ export function CapacitySplit() {
             ))}
           </div>
           <p className={styles.splitNote}>
-            The midday session is limited by the goats, who are already booked
-            into the 10:30. Pools are time-aware, so one shared resource draws
-            down across every session it touches.
+            The midday session is limited by the goats, a pool it shares with
+            the 10:30. A shared pool draws down across every session it is
+            attached to; time-aware pools, which hand capacity back between
+            sessions, are next on the roadmap.
           </p>
         </div>
 

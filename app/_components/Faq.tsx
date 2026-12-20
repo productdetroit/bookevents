@@ -15,7 +15,7 @@ const QUESTIONS: { q: string; a: string }[] = [
   },
   {
     q: "Can I move an event when it rains?",
-    a: "Cancel or move one date and resolve every attendee in one pass: notify them, offer other dates from the same event, issue store credit, or refund. Every action is logged.",
+    a: "Cancel one date and resolve every attendee in one pass: notify them, let them move to another date of the same event, or refund. Moving the whole date at once, and store credit, are on the roadmap. Every action is logged.",
   },
   {
     q: "Is the free plan actually usable?",

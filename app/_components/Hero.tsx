@@ -15,7 +15,7 @@ export function Hero() {
       <div>
         <p className={styles.heroBadge}>
           <span className={styles.dot} />
-          Built for Shopify &middot; POS &middot; Offline check-in
+          For Shopify &middot; Per-attendee tickets &middot; Offline check-in
         </p>
         <h1 className={styles.heroTitle}>Run the Event. Not the paperwork.</h1>
         <p className={styles.heroLede}>
