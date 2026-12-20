@@ -15,11 +15,7 @@ const QUESTIONS: { q: string; a: string }[] = [
   },
   {
     q: "Can I move an event when it rains?",
-    a: "Cancel or move one date and resolve every attendee in one pass: notify them, offer other dates from the same event, issue store credit, or refund. Every action is logged.",
-  },
-  {
-    q: "Is the free plan actually usable?",
-    a: "Every feature, unlimited events, unlimited tickets, and no monthly fee. You pay 1.5% of what you collect and nothing else. We will not show you a setting in admin that your customers cannot actually buy against.",
+    a: "Cancel one date and resolve every attendee in one pass: notify them, let them move to another date of the same event, or refund. Moving the whole date at once, and store credit, are on the roadmap. Every action is logged.",
   },
   {
     q: "What are you not good at?",

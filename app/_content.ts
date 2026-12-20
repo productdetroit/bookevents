@@ -19,7 +19,6 @@ export const INSTALL_URL = "#install";
 
 export const NAV_LINKS = [
   { href: "#features", label: "Features" },
-  { href: "#pricing", label: "Pricing" },
   { href: "#roadmap", label: "Roadmap" },
   { href: "#faq", label: "FAQ" },
 ] as const;

@@ -7,8 +7,7 @@ const COLUMNS: { heading: string; items: string[] }[] = [
       "Multiple ticket types per event, priced independently",
       "Recurring and seasonal schedules with blackout dates",
       "Real-time sell-out on the storefront",
-      "Events calendar as a theme app block",
-      "Add-ons at booking time",
+      "Booking widget with a date calendar, as a theme app block",
     ],
   },
   {
@@ -16,8 +15,7 @@ const COLUMNS: { heading: string; items: string[] }[] = [
     items: [
       "Details captured per attendee, not per order",
       "One ticket per person, not per receipt",
-      "Add, edit, transfer and resend by hand",
-      "Import and export the whole list",
+      "Resend tickets, or re-issue one attendee's ticket",
       "Custom fields per event — ages, diets, experience",
     ],
   },
@@ -25,19 +23,16 @@ const COLUMNS: { heading: string; items: string[] }[] = [
     heading: "At the door",
     items: [
       "QR tickets by email and PDF",
-      "Apple Wallet and Google Wallet passes",
       "Phone scanner with offline mode",
       "Double-scan prevention and reconciliation",
-      "Shopify POS check-in and door sales",
     ],
   },
   {
     heading: "Your brand",
     items: [
       "Tickets and emails carry your name, not ours",
-      "Confirmations and reminders you write yourself",
+      "Confirmations and reminders sent for you",
       "Built on theme app blocks, so themes can change",
-      "Built for Shopify standards from day one",
     ],
   },
 ];
@@ -46,14 +41,14 @@ export function Features() {
   return (
     <section id="features" className={styles.section}>
       <p className={`${styles.eyebrow} ${styles.sectionHead}`}>
-        Everything in every plan
+        What it does
       </p>
       <h2 className={styles.featuresTitle}>
         The unglamorous parts, done properly.
       </h2>
       <p className={styles.featuresLede}>
-        Nothing is gated. Every feature below is on every tier, including the
-        free one. Paying us lowers your rate; it does not raise your ceiling.
+        Every feature below works in the app today. Anything still being
+        built is on the roadmap, not here.
       </p>
 
       <div className={styles.featureGrid}>

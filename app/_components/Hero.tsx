@@ -15,7 +15,7 @@ export function Hero() {
       <div>
         <p className={styles.heroBadge}>
           <span className={styles.dot} />
-          Built for Shopify &middot; POS &middot; Offline check-in
+          For Shopify &middot; Per-attendee tickets &middot; Offline check-in
         </p>
         <h1 className={styles.heroTitle}>Run the Event. Not the paperwork.</h1>
         <p className={styles.heroLede}>
@@ -28,12 +28,9 @@ export function Hero() {
           <a href={INSTALL_URL} className={styles.btnPrimary}>
             Install on Shopify
           </a>
-          <a href="#pricing" className={styles.btnGhost}>
-            See pricing
+          <a href="#features" className={styles.btnGhost}>
+            See what it does
           </a>
-          <span className={styles.heroNote}>
-            Free to install. You pay only when you sell.
-          </span>
         </div>
       </div>
 
