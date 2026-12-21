@@ -5,9 +5,10 @@ import styles from "../_styles/marketing.module.css";
 import { PhotoFrame } from "./PhotoFrame";
 
 /*
- * Goat Life Farm is where Book Events was built and is run day to day.
- * Keep the copy to what happened there; it is not written as an
- * independent customer testimonial.
+ * Book Events is built by Product Detroit. Goat Life Farm helped shape it
+ * from real events. Keep this section to facts about what the farm needed
+ * and what was built; no quotes, ratings or results presented as a
+ * customer endorsement.
  */
 const NEEDS: { need: string; built: string }[] = [
   {
@@ -42,10 +43,10 @@ export function Origin() {
             />
           </a>
           <p className={`${styles.eyebrow} ${styles.sectionHead}`}>
-            Built at Goat Life Farm
+            Shaped with Goat Life Farm
           </p>
           <h2 className={styles.originTitle}>
-            We built it on a working farm, because the farm's last app did
+            We built it with a working farm, because the farm's last app did
             not understand one.
           </h2>
           <div className={styles.originBody}>
@@ -62,9 +63,9 @@ export function Origin() {
             </p>
             <p>
               That is not a bug in any one app. It is what happens when a
-              ticket is modelled as a unit of product inventory. So instead of
-              trying the next app, we built the one the farm needed, on the
-              farm. What you sell and what it consumes are two
+              ticket is modelled as a unit of product inventory. So we built
+              the one the farm needed, and worked through its real events
+              with the farm while we did. What you sell and what it consumes are two
               different things, and only the second one is capacity.
             </p>
             <p>
@@ -73,7 +74,7 @@ export function Origin() {
               need a rest and no bars at the gate, it will hold up for yours.
             </p>
             <p className={styles.originSignoff}>
-              Built in Detroit. We answer on weekends.
+              Built by Product Detroit. We answer on weekends.
             </p>
           </div>
         </div>
