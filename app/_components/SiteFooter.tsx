@@ -16,6 +16,7 @@ export function SiteFooter() {
             </a>
           ))}
           <a href="/privacy">Privacy</a>
+          <a href="/terms">Terms</a>
           <a href="mailto:hello@bookevents.app">Support</a>
         </nav>
       </div>

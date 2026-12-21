@@ -5,7 +5,7 @@ import { SITE_URL } from "./_content";
 /*
  * Served at /sitemap.xml, generated at build time.
  *
- * The home page and the privacy policy. Add each new route here.
+ * The home page, the privacy policy and the terms. Add each new route here.
  *
  * Deliberately no lastModified: the honest value is "when the copy last
  * changed", which nothing here tracks. Wiring it to new Date() would stamp
@@ -19,6 +19,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${SITE_URL}/privacy`,
+    },
+    {
+      url: `${SITE_URL}/terms`,
     },
   ];
 }
