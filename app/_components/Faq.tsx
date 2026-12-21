@@ -18,6 +18,10 @@ const QUESTIONS: { q: string; a: string }[] = [
     a: "Cancel one date and resolve every attendee in one pass: notify them, let them move to another date of the same event, or refund. Moving the whole date at once, and store credit, are on the roadmap. Every action is logged.",
   },
   {
+    q: "We already sell tickets with another app. Why switch?",
+    a: "If every ticket you sell is one person against one limit, you may not need to. Switch when a ticket stands for more than one guest, when a session runs out of something other than seats, or when your gate has no signal. That was Goat Life Farm on its previous app, and it is why we built this there.",
+  },
+  {
     q: "What are you not good at?",
     a: "Arena and concert selling, conference agendas, equipment rental, and one-to-one appointments. If that is your business, another app in the category will serve you better.",
   },

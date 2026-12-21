@@ -17,12 +17,17 @@ export const SITE_URL = "https://www.bookevents.app";
  */
 export const INSTALL_URL = "#install";
 
+/** The farm where Book Events was built. */
+export const GOAT_LIFE_URL = "https://goatlife.farm";
+
 /*
  * Root-relative so the same links work from /privacy; on the home page the
  * browser treats them as in-page jumps.
  */
 export const NAV_LINKS = [
+  { href: "/#challenges", label: "Why us" },
   { href: "/#features", label: "Features" },
+  { href: "/#goat-life", label: "Goat Life" },
   { href: "/#roadmap", label: "Roadmap" },
   { href: "/#faq", label: "FAQ" },
 ] as const;

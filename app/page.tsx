@@ -1,4 +1,6 @@
 import { CapacitySplit } from "./_components/CapacitySplit";
+import { Challenges } from "./_components/Challenges";
+import { Checklist } from "./_components/Checklist";
 import { Faq } from "./_components/Faq";
 import { Features } from "./_components/Features";
 import { Hero } from "./_components/Hero";
@@ -16,9 +18,11 @@ export default function MarketingPage() {
       <SiteHeader />
       <main>
         <Hero />
+        <Challenges />
         <StatsBand />
         <Features />
         <CapacitySplit />
+        <Checklist />
         {/* The design gates this section behind a showRoadmap prop; it ships on. */}
         <Roadmap />
         <Pricing />
