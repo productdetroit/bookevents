@@ -8,7 +8,7 @@ export function SiteFooter() {
       <div className={styles.footerRow}>
         <Mark size={24} />
         <span className={styles.footerWordmark}>Book Events</span>
-        <span className={styles.footerDomain}>bookevents.app</span>
+        <span className={styles.footerDomain}>by Product Detroit</span>
         <nav className={styles.footerLinks} aria-label="Footer">
           {NAV_LINKS.map((link) => (
             <a key={link.href} href={link.href}>
