@@ -43,11 +43,11 @@ const CHALLENGES: { problem: string; detail: string; answer: string }[] = [
       "Cancel the date and look after every attendee in one pass: notify them, move them to another date of the same event, or refund them. Every action is logged.",
   },
   {
-    problem: "You need to know who is coming, not who paid.",
+    problem: "Someone turns up without a ticket.",
     detail:
-      "One order can bring six people with six ages and two allergies. A receipt with one name on it does not tell you any of that.",
+      "Walk-ups are money at the gate. Selling to them usually means a second device, a cash box, and a guess at how many places are really left.",
     answer:
-      "Every attendee gets their own ticket and code, with the details you ask for per event: names, ages, diets, experience.",
+      "Open the Sell tab on the same phone you check guests in with. The places are held while the guest pays in your own Shopify checkout from a QR code, and they are checked in the moment it goes through.",
   },
 ];
 

@@ -9,6 +9,7 @@ const STAGES: { label: string; dot: string; items: string[] }[] = [
       "Recurring schedules and blackout dates",
       "Per-attendee QR tickets by email and PDF",
       "Offline scanning and reconciliation",
+      "Door sales from the check-in app",
       "Theme blocks and a storefront that needs no setup",
     ],
   },

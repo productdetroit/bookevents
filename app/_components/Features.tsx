@@ -25,6 +25,7 @@ const COLUMNS: { heading: string; items: string[] }[] = [
       "QR tickets by email and PDF",
       "Phone scanner with offline mode",
       "Double-scan prevention and reconciliation",
+      "Walk-up sales on the same phone, paid through Shopify Checkout",
     ],
   },
   {
