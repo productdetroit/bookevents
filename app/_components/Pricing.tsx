@@ -21,19 +21,19 @@ const PLANS: Plan[] = [
       "Every feature, nothing withheld",
       "Unlimited events, occurrences and tickets",
       "No monthly fee, so an empty month bills nothing",
-      "Refunded and cancelled tickets are not billed",
+      "Tickets refunded in the same billing cycle are not billed",
     ],
     cta: "Install free",
   },
   {
     name: "Standard",
     for: "For a calendar that runs all season.",
-    amount: "$29",
+    amount: "$19",
     rate: "plus 0.75% of booking revenue",
     points: [
       "The same product, at half the rate",
-      "Worth moving to above roughly $5,800 a month in bookings",
-      "Refunded and cancelled tickets are not billed",
+      "Worth moving to above roughly $2,500 a month in bookings",
+      "Tickets refunded in the same billing cycle are not billed",
     ],
     cta: "Start on Standard",
     featured: true,
@@ -41,12 +41,12 @@ const PLANS: Plan[] = [
   {
     name: "Unlimited",
     for: "For high volume, with nothing on top.",
-    amount: "$249",
+    amount: "$199",
     rate: "no usage fee, whatever you sell",
     points: [
       "No percentage of booking revenue at all",
-      "Worth moving to above roughly $29,000 a month in bookings",
-      "Live weekend support, because that is when events happen",
+      "Worth moving to above roughly $24,000 a month in bookings",
+      "A flat monthly price you can plan the season around",
     ],
     cta: "Start on Unlimited",
   },
@@ -101,11 +101,13 @@ export function Pricing() {
       </div>
 
       <p className={styles.finePrint}>
-        Booking revenue means what you actually captured, net of refunds,
+        Booking revenue means the ticket revenue you actually captured, less refunds made in the same billing cycle,
         excluding shipping and tax. There is no per-ticket fee on any tier, and
-        no feature is withheld from any tier. Change tier whenever you like;
-        billing follows Shopify&rsquo;s usage charges, so you approve the
-        monthly cap yourself.
+        no feature is withheld from any tier. You choose and change your plan
+        on Shopify&rsquo;s own plan page, and every charge appears on your
+        Shopify bill. Development stores are free on every plan. Prices are in
+        US dollars; revenue in another currency is converted at the European
+        Central Bank&rsquo;s daily reference rate.
       </p>
     </section>
   );

@@ -6,6 +6,7 @@ import { Features } from "./_components/Features";
 import { Hero } from "./_components/Hero";
 import { InstallCta } from "./_components/InstallCta";
 import { Origin } from "./_components/Origin";
+import { Pricing } from "./_components/Pricing";
 import { Roadmap } from "./_components/Roadmap";
 import { SiteFooter } from "./_components/SiteFooter";
 import { SiteHeader } from "./_components/SiteHeader";
@@ -24,6 +25,7 @@ export default function MarketingPage() {
         <Checklist />
         {/* The design gates this section behind a showRoadmap prop; it ships on. */}
         <Roadmap />
+        <Pricing />
         <Origin />
         <Faq />
         <InstallCta />
