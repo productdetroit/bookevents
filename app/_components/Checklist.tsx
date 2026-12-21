@@ -27,6 +27,10 @@ const QUESTIONS: { q: string; a: string }[] = [
     a: "Yes, with their own code and their own details.",
   },
   {
+    q: "Can you sell to walk-ups on the phone you check guests in with?",
+    a: "Yes. Their places are held while they pay through your Shopify checkout, and they are checked in when it clears.",
+  },
+  {
     q: "When you cancel a date, how many screens does it take to look after everyone?",
     a: "One.",
   },
@@ -39,7 +43,7 @@ export function Checklist() {
         Comparing apps
       </p>
       <h2 className={styles.featuresTitle}>
-        Six questions to ask any ticketing app.
+        Seven questions to ask any ticketing app.
       </h2>
       <p className={styles.featuresLede}>
         Plenty of Shopify apps will sell a ticket. Ask these before your first

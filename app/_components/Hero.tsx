@@ -19,7 +19,7 @@ export function Hero() {
         </p>
         <h1 className={styles.heroTitle}>Run the Event. Not the paperwork.</h1>
         <p className={styles.heroLede}>
-          Book Events sells the tickets, holds the capacity, and gets everyone
+          Book Events sells the tickets, online and at the door, holds the capacity, and gets everyone
           through the gate, so your attention stays on the evening you are
           actually putting on. Tell it your real limits &mdash; seats, staff,
           mats, kits, goats &mdash; and it holds the tightest one for you.
