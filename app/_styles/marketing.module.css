@@ -725,6 +725,16 @@
   gap: 18px;
 }
 
+.originLogo {
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+.originLogo img {
+  display: block;
+  height: auto;
+}
+
 .originSignoff {
   color: var(--stone);
   font-size: 15px;

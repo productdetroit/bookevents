@@ -11,10 +11,13 @@ export function PhotoFrame({
   src,
   alt,
   note,
+  position,
 }: {
   src?: string;
   alt?: string;
   note: string;
+  /** CSS object-position, for photographs whose subject is off centre. */
+  position?: string;
 }) {
   if (!src) {
     return (
@@ -32,6 +35,7 @@ export function PhotoFrame({
         alt={alt ?? note}
         fill
         sizes="(max-width: 1040px) 100vw, 440px"
+        style={position ? { objectPosition: position } : undefined}
       />
     </div>
   );

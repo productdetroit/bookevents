@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 import { GOAT_LIFE_URL } from "../_content";
 import styles from "../_styles/marketing.module.css";
 import { PhotoFrame } from "./PhotoFrame";
@@ -31,6 +33,14 @@ export function Origin() {
     <section id="goat-life" className={styles.section}>
       <div className={styles.origin}>
         <div>
+          <a href={GOAT_LIFE_URL} rel="noopener" className={styles.originLogo}>
+            <Image
+              src="/goat-life-logo.png"
+              alt="Goat Life Farm"
+              width={120}
+              height={111}
+            />
+          </a>
           <p className={`${styles.eyebrow} ${styles.sectionHead}`}>
             Built at Goat Life Farm
           </p>
@@ -69,9 +79,14 @@ export function Origin() {
         </div>
 
         <div className={styles.originAside}>
-          <PhotoFrame note="Photograph: the barn set for a farm-to-table dinner" />
+          <PhotoFrame
+            src="/goat-life-barn.jpg"
+            alt="The white barn at Goat Life Farm at sunset, with striped umbrellas and a wildflower meadow in front"
+            note="Photograph: the barn at Goat Life Farm"
+            position="30% 60%"
+          />
           <p className={styles.originCaption}>
-            Forty seats. Two kitchen staff. One evening.
+            The barn at Goat Life Farm, Oxford, Michigan.
           </p>
           <dl className={styles.needs}>
             <div className={styles.needsHead}>
