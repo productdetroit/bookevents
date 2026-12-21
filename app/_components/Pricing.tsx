@@ -105,7 +105,9 @@ export function Pricing() {
         excluding shipping and tax. There is no per-ticket fee on any tier, and
         no feature is withheld from any tier. You choose and change your plan
         on Shopify&rsquo;s own plan page, and every charge appears on your
-        Shopify bill. Development stores are free on every plan.
+        Shopify bill. Development stores are free on every plan. Prices are in
+        US dollars; revenue in another currency is converted at the European
+        Central Bank&rsquo;s daily reference rate.
       </p>
     </section>
   );
