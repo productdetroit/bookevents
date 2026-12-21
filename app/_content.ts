@@ -17,7 +17,7 @@ export const SITE_URL = "https://www.bookevents.app";
  */
 export const INSTALL_URL = "#install";
 
-/** Our reference and co-development customer. */
+/** The farm where Book Events was built. */
 export const GOAT_LIFE_URL = "https://goatlife.farm";
 
 /*

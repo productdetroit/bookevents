@@ -19,7 +19,7 @@ const QUESTIONS: { q: string; a: string }[] = [
   },
   {
     q: "We already sell tickets with another app. Why switch?",
-    a: "If every ticket you sell is one person against one limit, you may not need to. Switch when a ticket stands for more than one guest, when a session runs out of something other than seats, or when your gate has no signal. That was Goat Life Farm on their previous app, and it is why we built this with them.",
+    a: "If every ticket you sell is one person against one limit, you may not need to. Switch when a ticket stands for more than one guest, when a session runs out of something other than seats, or when your gate has no signal. That was Goat Life Farm on its previous app, and it is why we built this there.",
   },
   {
     q: "What are you not good at?",

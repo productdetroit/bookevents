@@ -3,9 +3,9 @@ import styles from "../_styles/marketing.module.css";
 import { PhotoFrame } from "./PhotoFrame";
 
 /*
- * Goat Life Farm is our reference and co-development customer. Any quote,
- * result figure or logo of theirs needs Joe's sign-off (and theirs) before
- * it is added here.
+ * Goat Life Farm is where Book Events was built and is run day to day.
+ * Keep the copy to what happened there; it is not written as an
+ * independent customer testimonial.
  */
 const NEEDS: { need: string; built: string }[] = [
   {
@@ -32,11 +32,11 @@ export function Origin() {
       <div className={styles.origin}>
         <div>
           <p className={`${styles.eyebrow} ${styles.sectionHead}`}>
-            Built with Goat Life Farm
+            Built at Goat Life Farm
           </p>
           <h2 className={styles.originTitle}>
-            We built it alongside a working farm, because their last app
-            did not understand one.
+            We built it on a working farm, because the farm's last app did
+            not understand one.
           </h2>
           <div className={styles.originBody}>
             <p>
@@ -53,12 +53,12 @@ export function Origin() {
             <p>
               That is not a bug in any one app. It is what happens when a
               ticket is modelled as a unit of product inventory. So instead of
-              switching to the next app, Goat Life partnered with us to build
-              the one they needed. What you sell and what it consumes are two
+              trying the next app, we built the one the farm needed, on the
+              farm. What you sell and what it consumes are two
               different things, and only the second one is capacity.
             </p>
             <p>
-              Every feature on this page was shaped by their events first. If
+              Every feature on this page was shaped by the farm's events first. If
               it holds up for a farm with families at every dinner, goats that
               need a rest and no bars at the gate, it will hold up for yours.
             </p>
