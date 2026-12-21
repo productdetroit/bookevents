@@ -59,7 +59,9 @@ export default function PrivacyPage() {
         </p>
         <p>
           For information about merchants using the app, and about visitors to
-          bookevents.app, we are the controller.
+          bookevents.app, we are the controller. Our{" "}
+          <a href="/terms">terms of service</a> include the data processing
+          terms between us and merchants.
         </p>
 
         <h2>Information we collect</h2>
@@ -255,7 +257,8 @@ export default function PrivacyPage() {
           Data is encrypted in transit and at rest. Each shop&apos;s data is
           kept separate from every other shop&apos;s. Access to production
           systems is limited to the people who run the service, and every
-          account with that access uses two-step sign-in. If we learn of a
+          account with that access uses two-step sign-in. We keep a log of each
+          time customer or guest information is viewed, downloaded or exported. If we learn of a
           breach that affects your information, we will notify the affected
           merchants and, where the law requires, the authorities and the people
           affected.
