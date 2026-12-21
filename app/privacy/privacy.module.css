@@ -1,0 +1,88 @@
+/* Long-form legal text: one readable column, plain headings. */
+
+.page {
+  max-width: 72ch;
+  margin: 0 auto;
+  padding: clamp(48px, 7vw, 96px) var(--gutter) 0;
+  color: var(--bark);
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+.page h1 {
+  font-family: var(--font-display);
+  font-weight: 300;
+  letter-spacing: -0.028em;
+  line-height: 1.1;
+  font-size: clamp(32px, 4.6vw, 48px);
+  color: var(--ink);
+  margin: 0 0 8px;
+}
+
+.updated {
+  font-size: 14px;
+  color: var(--stone);
+  margin: 0 0 40px;
+}
+
+.page h2 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  font-size: 24px;
+  color: var(--ink);
+  margin: 48px 0 12px;
+}
+
+.page h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--ink);
+  margin: 28px 0 8px;
+}
+
+.page p,
+.page ul {
+  margin: 0 0 16px;
+}
+
+.page ul {
+  list-style: disc;
+  padding-left: 1.25em;
+}
+
+.page li {
+  margin-bottom: 6px;
+}
+
+.page a {
+  color: var(--terracotta);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.page table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+  margin: 0 0 16px;
+}
+
+.page th,
+.page td {
+  text-align: left;
+  vertical-align: top;
+  padding: 10px 12px 10px 0;
+  border-bottom: 1px solid var(--chalk);
+}
+
+.page th {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.back {
+  display: inline-block;
+  font-size: 14px;
+  margin-bottom: 32px;
+}

@@ -15,6 +15,7 @@ export function SiteFooter() {
               {link.label}
             </a>
           ))}
+          <a href="/privacy">Privacy</a>
           <a href="mailto:hello@bookevents.app">Support</a>
         </nav>
       </div>
