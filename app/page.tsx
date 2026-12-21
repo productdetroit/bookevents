@@ -4,6 +4,7 @@ import { Checklist } from "./_components/Checklist";
 import { Faq } from "./_components/Faq";
 import { Features } from "./_components/Features";
 import { Hero } from "./_components/Hero";
+import { HowItWorks } from "./_components/HowItWorks";
 import { InstallCta } from "./_components/InstallCta";
 import { Origin } from "./_components/Origin";
 import { Pricing } from "./_components/Pricing";
@@ -19,6 +20,7 @@ export default function MarketingPage() {
       <main>
         <Hero />
         <Challenges />
+        <HowItWorks />
         <StatsBand />
         <Features />
         <CapacitySplit />

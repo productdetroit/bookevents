@@ -11,7 +11,7 @@ export function SiteHeader() {
           <span className={styles.wordmark}>Book Events</span>
         </a>
         {/*
-         * Five links do not earn a disclosure menu. Below 860px the nav
+         * Six links do not earn a disclosure menu. Below 860px the nav
          * drops to its own row under the mark, so every section stays one
          * tap away and the install button keeps the top line.
          */}

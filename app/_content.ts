@@ -26,6 +26,7 @@ export const GOAT_LIFE_URL = "https://goatlife.farm";
  */
 export const NAV_LINKS = [
   { href: "/#challenges", label: "Why us" },
+  { href: "/#how-it-works", label: "How it works" },
   { href: "/#features", label: "Features" },
   { href: "/#goat-life", label: "Goat Life" },
   { href: "/#roadmap", label: "Roadmap" },
