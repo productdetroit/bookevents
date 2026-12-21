@@ -17,8 +17,12 @@ export const SITE_URL = "https://www.bookevents.app";
  */
 export const INSTALL_URL = "#install";
 
+/*
+ * Root-relative so the same links work from /privacy; on the home page the
+ * browser treats them as in-page jumps.
+ */
 export const NAV_LINKS = [
-  { href: "#features", label: "Features" },
-  { href: "#roadmap", label: "Roadmap" },
-  { href: "#faq", label: "FAQ" },
+  { href: "/#features", label: "Features" },
+  { href: "/#roadmap", label: "Roadmap" },
+  { href: "/#faq", label: "FAQ" },
 ] as const;
