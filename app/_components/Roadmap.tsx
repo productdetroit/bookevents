@@ -9,7 +9,7 @@ const STAGES: { label: string; dot: string; items: string[] }[] = [
       "Recurring schedules and blackout dates",
       "Per-attendee QR tickets by email and PDF",
       "Offline scanning and reconciliation",
-      "Door sales from the check-in app",
+      "Door sales on Shopify POS",
       "Theme blocks and a storefront that needs no setup",
     ],
   },
@@ -19,7 +19,7 @@ const STAGES: { label: string; dot: string; items: string[] }[] = [
     items: [
       "Time-aware pools across overlapping sessions",
       "Weather cancellation and bulk reschedule in one action",
-      "Wallet passes and POS check-in",
+      "Wallet passes",
       "Add-ons at booking time",
       "Add, edit and transfer attendees by hand; import and export the list",
       "Notification copy you write yourself",
