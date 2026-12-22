@@ -206,9 +206,10 @@ export default function PrivacyPage() {
               </td>
               <td>
                 Paints decorative artwork for a merchant&apos;s shareable
-                calendar image when they use that helper. Receives the month
-                and the merchant&apos;s style words only, never customer or
-                guest data.
+                calendar image when they use that helper. Receives the month,
+                the merchant&apos;s style words, the type of business and the
+                names of that month&apos;s events only, never the store&apos;s
+                location or any customer or guest data.
               </td>
               <td>Germany, United States</td>
             </tr>
