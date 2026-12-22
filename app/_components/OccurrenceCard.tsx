@@ -3,8 +3,8 @@ import { Meter, type MeterTone } from "./Meter";
 
 const POOLS: { name: string; fill: number; tone: MeterTone; value: string }[] =
   [
-    { name: "Seats", fill: 85, tone: "ochre", value: "34 / 40" },
-    { name: "Kitchen staff", fill: 50, tone: "field", value: "1 / 2" },
+    { name: "Seats", fill: 70, tone: "field", value: "28 / 40" },
+    { name: "Kitchen staff", fill: 100, tone: "terracotta", value: "2 / 2" },
   ];
 
 type Ticket = {
@@ -88,9 +88,9 @@ export function OccurrenceCard() {
         ))}
       </div>
       <p className={styles.cardNote}>
-        Private table is unavailable: <strong>kitchen staff</strong> is the
-        binding constraint, not seats. Your customers see that sentence, in your
-        words.
+        Twelve seats are open, but the <strong>kitchen staff</strong> are fully
+        booked, so Private table is sold out. Customers see &ldquo;Sold
+        out&rdquo;, not your staffing.
       </p>
     </div>
   );
