@@ -200,14 +200,17 @@ export default function PrivacyPage() {
               <td>United States</td>
             </tr>
             <tr>
-              <td>Google (via Vercel AI Gateway)</td>
+              <td>
+                Black Forest Labs, with Google as backup (via Vercel AI
+                Gateway)
+              </td>
               <td>
                 Paints decorative artwork for a merchant&apos;s shareable
                 calendar image when they use that helper. Receives the month
                 and the merchant&apos;s style words only, never customer or
                 guest data.
               </td>
-              <td>United States</td>
+              <td>Germany, United States</td>
             </tr>
             <tr>
               <td>Google Analytics</td>
