@@ -11,7 +11,7 @@ const QUESTIONS: { q: string; a: string }[] = [
   },
   {
     q: "Do I need signal at the gate?",
-    a: "No. Load the attendee list before you walk down, scan offline all evening, and the phone reconciles when it finds a bar again. Double scans are caught either way. Selling to walk-ups at the door does need a signal, because the guest pays through Shopify checkout.",
+    a: "No. Load the attendee list before you walk down, scan offline all evening, and the phone reconciles when it finds a bar again. Double scans are caught either way. Selling to walk-ups on Shopify POS does need a signal, because the places are held before you take payment.",
   },
   {
     q: "Can I move an event when it rains?",

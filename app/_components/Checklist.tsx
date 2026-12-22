@@ -27,8 +27,8 @@ const QUESTIONS: { q: string; a: string }[] = [
     a: "Yes, with their own code and their own details.",
   },
   {
-    q: "Can you sell to walk-ups on the phone you check guests in with?",
-    a: "Yes. Their places are held while they pay through your Shopify checkout, and they are checked in when it clears.",
+    q: "Can you sell to walk-ups without overselling the date?",
+    a: "Yes, on Shopify POS. Their places are held before they pay, and they are checked in when the sale goes through.",
   },
   {
     q: "When you cancel a date, how many screens does it take to look after everyone?",

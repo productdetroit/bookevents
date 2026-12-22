@@ -6,7 +6,8 @@ import styles from "../_styles/marketing.module.css";
  * bookevents-app main (CLAUDE.md, BE-162). Checked 2026-12-21 against
  * app/catalogue (product and variants made for you), app/notifications
  * (ticket email with per-guest QR and PDF; reminders default to 7 days and
- * 1 day before) and app/checkin (offline scanner, door sales).
+ * 1 day before) and app/checkin (offline scanner), and extensions/bookevents-pos
+ * (door sales on Shopify POS, checked 2026-12-22).
  */
 const LANES: { who: string; title: string; steps: { title: string; body: string }[] }[] = [
   {
@@ -71,7 +72,7 @@ const LANES: { who: string; title: string; steps: { title: string; body: string 
       },
       {
         title: "Sell to walk-ups",
-        body: "From the Sell tab on the same phone. The guest pays from a QR code and is checked in when it goes through.",
+        body: "On Shopify POS, by cash or card. The places are held before you take payment, and the guest is checked in when the sale goes through.",
       },
     ],
   },

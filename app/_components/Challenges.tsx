@@ -47,7 +47,7 @@ const CHALLENGES: { problem: string; detail: string; answer: string }[] = [
     detail:
       "Walk-ups are money at the gate. Selling to them usually means a second device, a cash box, and a guess at how many places are really left.",
     answer:
-      "Open the Sell tab on the same phone you check guests in with. The places are held while the guest pays in your own Shopify checkout from a QR code, and they are checked in the moment it goes through.",
+      "Sell the ticket on Shopify POS, by cash or card. Book Events holds the places before you take payment, so the gate and your online store never sell the same one, and the guests are checked in when the sale goes through.",
   },
 ];
 
