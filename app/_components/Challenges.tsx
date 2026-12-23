@@ -19,7 +19,7 @@ const CHALLENGES: { problem: string; detail: string; answer: string }[] = [
     detail:
       "Goat yoga runs out of goats before it runs out of mats. A tour runs out of guides before it runs out of wagon seats. One number per session cannot say that.",
     answer:
-      "Name every limit once: seats, staff, mats, kits, animals. Book Events holds the tightest one, and tells customers which limit is running out, in your words.",
+      "Name every limit once: seats, staff, mats, kits, animals. Book Events holds the tightest one. Customers see how many tickets are left, never which limit is behind it.",
   },
   {
     problem: "Two people want the last place.",
