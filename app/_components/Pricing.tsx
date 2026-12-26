@@ -18,7 +18,7 @@ const PLANS: Plan[] = [
     amount: "$0",
     rate: "plus 1.5% of booking revenue",
     points: [
-      "Every feature, nothing withheld",
+      "Every feature except waivers",
       "Unlimited events, occurrences and tickets",
       "No monthly fee, so an empty month bills nothing",
       "Tickets refunded in the same billing cycle are not billed",
@@ -31,7 +31,7 @@ const PLANS: Plan[] = [
     amount: "$19",
     rate: "plus 0.75% of booking revenue",
     points: [
-      "The same product, at half the rate",
+      "The same features as Free, at half the rate",
       "Worth moving to above roughly $2,500 a month in bookings",
       "Tickets refunded in the same billing cycle are not billed",
     ],
@@ -39,11 +39,24 @@ const PLANS: Plan[] = [
     featured: true,
   },
   {
+    name: "Standard + Waivers",
+    for: "For events that need a signature.",
+    amount: "$29",
+    rate: "plus 0.75% of booking revenue",
+    points: [
+      "Everything in Standard, plus waivers",
+      "Collect and store signed waivers, online or at the gate",
+      "No limit on signatures and no fee per signature",
+    ],
+    cta: "Start with waivers",
+  },
+  {
     name: "Unlimited",
     for: "For high volume, with nothing on top.",
     amount: "$199",
     rate: "no usage fee, whatever you sell",
     points: [
+      "Every feature, waivers included",
       "No percentage of booking revenue at all",
       "Worth moving to above roughly $24,000 a month in bookings",
       "A flat monthly price you can plan the season around",
@@ -61,9 +74,9 @@ export function Pricing() {
           Free to install. You pay when you sell.
         </h2>
         <p className={styles.pricingLede}>
-          Same product on every tier. Start on Free with no monthly fee at all,
-          and move to a lower rate when your volume makes it worth it. Seasonal
-          operators pay nothing in the off months.
+          Every plan has the same features, except waivers. Start on Free with
+          no monthly fee at all, and move up when you need waivers or your volume
+          makes a lower rate worth it. On Free, an off month costs nothing.
         </p>
       </div>
 
@@ -102,8 +115,8 @@ export function Pricing() {
 
       <p className={styles.finePrint}>
         Booking revenue means the ticket revenue you actually captured, less refunds made in the same billing cycle,
-        excluding shipping and tax. There is no per-ticket fee on any tier, and
-        no feature is withheld from any tier. You choose and change your plan
+        excluding shipping and tax. There is no per-ticket fee on any plan.
+        Waivers are the only feature that depends on your plan. You choose and change your plan
         on Shopify&rsquo;s own plan page, and every charge appears on your
         Shopify bill. Development stores are free on every plan. Prices are in
         US dollars; revenue in another currency is converted at the European
