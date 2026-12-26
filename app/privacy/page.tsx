@@ -74,7 +74,9 @@ export default function PrivacyPage() {
           </li>
           <li>
             The name and email address of the staff member who opens the app,
-            which Shopify provides when they sign in.
+            which Shopify provides when they sign in, and the store
+            owner&apos;s email address, which we keep so we can send the owner
+            copies of signed waivers.
           </li>
           <li>
             Everything the merchant sets up in the app: events, schedules,
@@ -85,7 +87,12 @@ export default function PrivacyPage() {
           <li>
             If the merchant uses the optional &quot;write a description&quot;
             helper, the event details they submit with it, and a record of each
-            request (feature, model, token counts, time taken).
+            request (feature, model, token counts, time taken). The same goes
+            for the event summary they submit for a first draft of a waiver.
+          </li>
+          <li>
+            If the merchant uses waivers, the wording they write, and which
+            staff member accepted our waiver terms and when.
           </li>
         </ul>
 
@@ -103,6 +110,14 @@ export default function PrivacyPage() {
           <li>
             Booking, ticket and check-in records: which tickets were bought for
             which date, and when each ticket was scanned at the door.
+          </li>
+          <li>
+            If the merchant asks guests to sign a waiver: the guest&apos;s
+            name, the signer&apos;s name and email address, whether they sign
+            for themselves or as a parent or guardian, the wording and
+            statements they agreed to, when and how they signed, the address
+            the signing link was sent to, and the signer&apos;s IP address and
+            browser type.
           </li>
           <li>
             A record of each email we sent for the merchant (recipient address,
@@ -138,6 +153,11 @@ export default function PrivacyPage() {
             To send the emails the merchant has turned on: the &quot;your
             tickets&quot; email after purchase and reminder emails before the
             event. These come from the merchant&apos;s shop name.
+          </li>
+          <li>
+            To collect and store signed waivers for the merchant, email signers
+            their copy, and give the merchant copies in the app and by daily
+            email.
           </li>
           <li>
             To answer Shopify privacy requests on the merchant&apos;s behalf
@@ -188,14 +208,16 @@ export default function PrivacyPage() {
             </tr>
             <tr>
               <td>Resend</td>
-              <td>Sends ticket and reminder emails</td>
+              <td>Sends ticket, reminder and waiver emails</td>
               <td>United States</td>
             </tr>
             <tr>
               <td>Anthropic (via Vercel AI Gateway)</td>
               <td>
-                Writes event descriptions when a merchant uses that helper.
-                Receives event details only, never customer or guest data.
+                Writes event descriptions and first drafts of waivers when a
+                merchant uses those helpers. Receives event details and the
+                merchant&apos;s own summary only, never customer or guest
+                data.
               </td>
               <td>United States</td>
             </tr>
@@ -231,14 +253,18 @@ export default function PrivacyPage() {
             We keep a shop&apos;s data while the app is installed. When a
             merchant uninstalls, Shopify sends us a deletion request about 48
             hours later, and we then permanently erase everything we hold for
-            that shop.
+            that shop. If the shop has signed waivers, we first email the store
+            owner a link to download them, and erase everything 28 days after
+            the uninstall.
           </li>
           <li>
             When a merchant asks Shopify to erase a customer, we delete that
             customer&apos;s email address, attendee answers and email records
             from the shop&apos;s bookings. Anonymous counts (how many tickets
             were sold and scanned) stay, so the shop&apos;s records still add
-            up.
+            up. A signed waiver also stays, with the details listed above,
+            because the merchant may need it if there is a legal claim. It is
+            erased with the rest of the shop&apos;s data after an uninstall.
           </li>
           <li>Server logs are kept for a short period by Vercel.</li>
         </ul>
@@ -254,7 +280,8 @@ export default function PrivacyPage() {
             <strong>Guests and shoppers:</strong> contact the shop you bought
             from. When a shop asks Shopify for your data or for its deletion,
             Shopify passes the request to us automatically: we send your data
-            to the shop owner, or erase it, as asked. You can also write to us
+            to the shop owner, or erase it, as asked (signed waivers are kept,
+            as explained above). You can also write to us
             at <Mail /> and we will work with the shop.
           </li>
           <li>
@@ -282,7 +309,8 @@ export default function PrivacyPage() {
         <p>
           The app is for businesses. We do not knowingly collect information
           from children ourselves. A merchant may record a guest&apos;s age or
-          name for an event booked by a parent or guardian; that information is
+          name for an event booked by a parent or guardian, and a parent or
+          guardian may sign a waiver for a child; that information is
           handled as described above, on the merchant&apos;s instructions.
         </p>
 

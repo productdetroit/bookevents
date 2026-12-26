@@ -47,7 +47,9 @@ export default function TermsPage() {
         <p>
           Book Events lets you sell tickets for events and experiences through
           your Shopify store, hold capacity, send ticket and reminder emails,
-          and check guests in. We may improve or change features over time. If
+          and check guests in. If you use waivers, you also accept separate
+          waiver terms in the app, and those apply where the two differ. We may
+          improve or change features over time. If
           we remove something you rely on, we will tell you in advance where
           we reasonably can.
         </p>
@@ -89,8 +91,8 @@ export default function TermsPage() {
           to personal data about your customers and guests that we process
           through the app (&quot;customer personal data&quot;): buyer email
           addresses and order numbers, attendee answers you choose to collect,
-          booking, ticket and check-in records, and records of emails we send
-          for you. Our <a href="/privacy">privacy policy</a> describes this
+          booking, ticket and check-in records, signed waivers if you collect
+          them, and records of emails we send for you. Our <a href="/privacy">privacy policy</a> describes this
           data in more detail.
         </p>
         <h3>Roles and instructions</h3>
@@ -139,6 +141,8 @@ export default function TermsPage() {
             We act on Shopify&apos;s customer data requests and customer
             erasure requests for your shop automatically, and will reasonably
             help you answer any other request from a customer or a regulator.
+            Signed waivers are the exception: we keep them after an erasure
+            request, because you may need them if there is a claim.
           </li>
           <li>
             If a customer contacts us directly, we will refer them to you.
@@ -162,7 +166,9 @@ export default function TermsPage() {
         <p>
           When you uninstall the app, Shopify sends us a deletion request about
           48 hours later, and we then permanently erase all data we hold for
-          your shop. You can download each date's attendee list as a CSV file before
+          your shop. If you have signed waivers, we first email the store owner
+          a link to download them, and erase everything 28 days after you
+          uninstall. You can download each date's attendee list as a CSV file before
           uninstalling.
         </p>
         <h3>Information</h3>
