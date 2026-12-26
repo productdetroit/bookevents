@@ -566,16 +566,19 @@
 
 .plans {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 24px;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
 }
 
 .plan {
   border: 1px solid var(--chalk);
   background: var(--card);
-  padding: 40px 34px;
-  display: flex;
-  flex-direction: column;
+  padding: 40px 24px;
+  /* Six rows shared with the other plans, so prices line up under names of any length. */
+  display: grid;
+  grid-row: span 6;
+  grid-template-rows: subgrid;
+  row-gap: 0;
   position: relative;
 }
 
@@ -639,7 +642,6 @@
   composes: list;
   gap: 12px;
   margin-bottom: 32px;
-  flex: 1;
 }
 
 .finePrint {
