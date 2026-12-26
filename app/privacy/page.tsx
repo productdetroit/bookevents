@@ -88,7 +88,11 @@ export default function PrivacyPage() {
             If the merchant uses the optional &quot;write a description&quot;
             helper, the event details they submit with it, and a record of each
             request (feature, model, token counts, time taken). The same goes
-            for the event summary they submit for a first draft of a waiver.
+            for the event summary they submit for a first draft of a waiver. To
+            fill in the blanks in that draft, we read the shop&apos;s name and
+            billing address from Shopify. We do not store the address or send
+            it to the AI provider; we keep only what the merchant saves in the
+            waiver.
           </li>
           <li>
             If the merchant uses waivers, the wording they write, and which
