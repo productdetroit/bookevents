@@ -50,7 +50,7 @@ const LANES: { who: string; title: string; steps: { title: string; body: string 
       },
       {
         title: "Gets their tickets by email",
-        body: "From your shop name: a QR code for every guest in the party, with a PDF attached.",
+        body: "From your shop name: a QR code for every guest in the party, the event's address and a PDF. They can send each friend their own ticket.",
       },
       {
         title: "Gets a reminder",
@@ -68,7 +68,7 @@ const LANES: { who: string; title: string; steps: { title: string; body: string 
       },
       {
         title: "Scan each guest",
-        body: "The screen shows their name and ticket. A code that has already been used is flagged.",
+        body: "The screen shows their name and ticket. A code that has already been used is flagged, and a guest who still owes a waiver can sign on the spot.",
       },
       {
         title: "Sell to walk-ups",
