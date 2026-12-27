@@ -13,7 +13,7 @@ import styles from "../privacy/privacy.module.css";
  * are shown in Shopify when a merchant installs or changes plan.
  */
 
-const UPDATED = "December 21, 2026";
+const UPDATED = "December 26, 2026";
 const CONTACT = "privacy@bookevents.app";
 const SUPPORT = "hello@bookevents.app";
 

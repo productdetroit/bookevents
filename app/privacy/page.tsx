@@ -13,7 +13,7 @@ import styles from "./privacy.module.css";
  * release and bump UPDATED.
  */
 
-const UPDATED = "December 21, 2026";
+const UPDATED = "December 26, 2026";
 const CONTACT = "privacy@bookevents.app";
 
 export const metadata: Metadata = {
