@@ -6,14 +6,14 @@ import styles from "./demo.module.css";
 /*
  * The full narrated demo, for sharing as a link (BE-212).
  *
- * Unlisted on purpose: nothing on the site links here, it is left out of
- * the sitemap, and it asks search engines not to index it. robots.txt must
+ * The home page shows the same video (DemoVideo.tsx, BE-222), so this page
+ * stays out of the menu, the sitemap and search results. robots.txt must
  * keep allowing it, because a crawler that is blocked never sees noindex.
  */
 
 const TITLE = "See Book Events at work";
 const DESCRIPTION =
-  "A four-minute tour: set up an event, sell the tickets, and check guests in at the door.";
+  "A five-minute tour: set up an event, let customers book it, fill the seats, and run the door.";
 
 export const metadata: Metadata = {
   title: `${TITLE} — Book Events`,

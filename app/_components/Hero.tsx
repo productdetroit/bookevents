@@ -28,8 +28,8 @@ export function Hero() {
           <a href={INSTALL_URL} className={styles.btnPrimary}>
             Install on Shopify
           </a>
-          <a href="#challenges" className={styles.btnGhost}>
-            See what it solves
+          <a href="#demo" className={styles.btnGhost}>
+            Watch the demo
           </a>
         </div>
       </div>
