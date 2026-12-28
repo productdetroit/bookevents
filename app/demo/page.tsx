@@ -1,14 +1,12 @@
 import type { Metadata } from "next";
 
 import { Mark } from "../_components/Mark";
+import { SiteFooter } from "../_components/SiteFooter";
 import styles from "./demo.module.css";
 
 /*
- * The full narrated demo, for sharing as a link (BE-212).
- *
- * The home page shows the same video (DemoVideo.tsx, BE-222), so this page
- * stays out of the menu, the sitemap and search results. robots.txt must
- * keep allowing it, because a crawler that is blocked never sees noindex.
+ * The full narrated demo (BE-212). The home page shows the shorter promo
+ * and links here (DemoVideo.tsx, BE-224).
  */
 
 const TITLE = "See Book Events at work";
@@ -19,7 +17,6 @@ export const metadata: Metadata = {
   title: `${TITLE} — Book Events`,
   description: DESCRIPTION,
   alternates: { canonical: "/demo" },
-  robots: { index: false, follow: false },
   openGraph: {
     type: "website",
     siteName: "Book Events",
@@ -38,24 +35,27 @@ export const metadata: Metadata = {
 
 export default function DemoPage() {
   return (
-    <main className={styles.page}>
-      <a href="/" className={styles.brand}>
-        <Mark size={28} />
-        Book Events
-      </a>
-      <h1>{TITLE}</h1>
-      <p className={styles.lede}>{DESCRIPTION}</p>
-      <video
-        className={styles.video}
-        src="/media/full-demo.mp4"
-        poster="/media/full-demo-poster.jpg"
-        width={1920}
-        height={1080}
-        controls
-        playsInline
-        preload="metadata"
-        aria-label="Book Events demo video, with narration"
-      />
-    </main>
+    <>
+      <main className={styles.page}>
+        <a href="/" className={styles.brand}>
+          <Mark size={28} />
+          Book Events
+        </a>
+        <h1>{TITLE}</h1>
+        <p className={styles.lede}>{DESCRIPTION}</p>
+        <video
+          className={styles.video}
+          src="/media/full-demo.mp4"
+          poster="/media/full-demo-poster.jpg"
+          width={1920}
+          height={1080}
+          controls
+          playsInline
+          preload="metadata"
+          aria-label="Book Events demo video, with narration"
+        />
+      </main>
+      <SiteFooter />
+    </>
   );
 }
