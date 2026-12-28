@@ -28,6 +28,7 @@ export const NAV_LINKS = [
   { href: "/#challenges", label: "Why us" },
   { href: "/#how-it-works", label: "How it works" },
   { href: "/#features", label: "Features" },
+  { href: "/demo", label: "Demo" },
   { href: "/#goat-life", label: "Goat Life" },
   { href: "/#roadmap", label: "Roadmap" },
   { href: "/#faq", label: "FAQ" },

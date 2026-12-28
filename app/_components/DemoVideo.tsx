@@ -1,8 +1,8 @@
 import styles from "../_styles/marketing.module.css";
 
 /*
- * The narrated product demo, also shared on its own at /demo (BE-222).
- * preload="none" keeps 37 MB off the home page until someone presses play.
+ * The two-minute promo (BE-223), with a link to the full narrated demo at
+ * /demo (BE-224). preload="none" keeps 24 MB off the home page until someone presses play.
  */
 export function DemoVideo() {
   return (
@@ -10,20 +10,23 @@ export function DemoVideo() {
       <p className={`${styles.eyebrow} ${styles.sectionHead}`}>Demo</p>
       <h2 className={styles.featuresTitle}>See Book Events at work.</h2>
       <p className={styles.demoLede}>
-        A five-minute tour: set up an event, let customers book it from a
-        calendar on your store, fill the seats, and run the door.
+        Two minutes on what changes when your store counts the chairs you
+        really have.
       </p>
       <video
         className={styles.demoVideo}
-        src="/media/full-demo.mp4"
-        poster="/media/full-demo-poster.jpg"
+        src="/media/promo.mp4"
+        poster="/media/promo-poster.jpg"
         width={1920}
         height={1080}
         controls
         playsInline
         preload="none"
-        aria-label="Book Events demo video, with narration"
+        aria-label="Book Events in two minutes, with narration"
       />
+      <a href="/demo" className={`${styles.btnGhost} ${styles.demoMore}`}>
+        Watch the full five-minute demo
+      </a>
     </section>
   );
 }

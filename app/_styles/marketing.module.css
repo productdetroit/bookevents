@@ -449,6 +449,11 @@
   background: var(--chalk);
 }
 
+.demoMore {
+  display: inline-block;
+  margin-top: 24px;
+}
+
 .featureGrid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -1200,6 +1205,14 @@
   .pricingHead {
     align-items: start;
     gap: 24px;
+  }
+}
+
+/* Seven links and the install button share one line down to 860px. */
+@media (max-width: 1000px) {
+  .nav {
+    gap: 14px;
+    font-size: 13px;
   }
 }
 

@@ -29,7 +29,7 @@ export function Hero() {
             Install on Shopify
           </a>
           <a href="#demo" className={styles.btnGhost}>
-            Watch the demo
+            Watch the video
           </a>
         </div>
       </div>
