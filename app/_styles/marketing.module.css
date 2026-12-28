@@ -426,6 +426,29 @@
   margin: 0 0 64px;
 }
 
+/* Below 860px the sticky header is two or three rows tall. */
+@media (max-width: 860px) {
+  .demoSection {
+    scroll-margin-top: 56px;
+  }
+}
+
+.demoLede {
+  composes: lede;
+  max-width: 56ch;
+  margin: 0 0 32px;
+}
+
+.demoVideo {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 1px solid var(--chalk);
+  border-radius: 12px;
+  background: var(--chalk);
+}
+
 .featureGrid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
