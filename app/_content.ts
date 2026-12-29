@@ -8,14 +8,8 @@
  */
 export const SITE_URL = "https://www.bookevents.app";
 
-/**
- * Copy and link targets for the marketing page.
- *
- * The Shopify listing does not exist yet, so every install call-to-action
- * points at the on-page install section. Swap INSTALL_URL for the real
- * app-store URL and every button follows.
- */
-export const INSTALL_URL = "#install";
+/** The Shopify App Store listing. Every install button points here. */
+export const INSTALL_URL = "https://apps.shopify.com/book-events";
 
 /** The working farm that helped shape Book Events. */
 export const GOAT_LIFE_URL = "https://goatlife.farm";
