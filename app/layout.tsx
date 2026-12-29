@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     siteName: "Book Events",
     title: "Run the event. Not the paperwork.",
     description:
-      "Ticketing for Shopify that models capacity properly: resource pools, timed holds, offline check-in. Free to install, you pay only when you sell.",
+      "Ticketing for Shopify that respects your real limits: guests, staff and kits, timed holds, offline check-in. Free to install, you pay only when you sell.",
     url: "/",
   },
   twitter: {

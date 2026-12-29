@@ -5,7 +5,7 @@ const STAGES: { label: string; dot: string; items: string[] }[] = [
     label: "Shipped",
     dot: "var(--field)",
     items: [
-      "Resource pools with consumption weights",
+      "A limit for guests, staff, mats or kits, and what each ticket uses",
       "Recurring schedules and blackout dates",
       "Per-attendee QR tickets by email and PDF",
       "Offline scanning and reconciliation",
@@ -22,7 +22,7 @@ const STAGES: { label: string; dot: string; items: string[] }[] = [
     label: "Next",
     dot: "var(--ochre)",
     items: [
-      "Time-aware pools across overlapping sessions",
+      "Limits shared between overlapping sessions",
       "Weather cancellation and bulk reschedule in one action",
       "Wallet passes",
       "Add, edit and transfer attendees by hand; import a list",
