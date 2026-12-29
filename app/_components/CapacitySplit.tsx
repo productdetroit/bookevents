@@ -49,10 +49,9 @@ export function CapacitySplit() {
             ))}
           </div>
           <p className={styles.splitNote}>
-            The midday session is limited by the goats, a pool it shares with
-            the 10:30. A shared pool draws down across every session it is
-            attached to; time-aware pools, which hand capacity back between
-            sessions, are next on the roadmap.
+            Every session counts its own limits. The midday session still has
+            mats, but no goats to go with them, so it stops selling. Limits
+            shared between sessions are next on the roadmap.
           </p>
         </div>
 
@@ -60,8 +59,7 @@ export function CapacitySplit() {
           <h2 className={styles.splitTitle}>One event, several limits.</h2>
           <p className={styles.splitBody}>
             A tour is limited by wagon seats and by one guide. A class is
-            limited by kits. A yoga session is limited by mats and by animals
-            shared with the session before it.
+            limited by kits. A yoga session is limited by mats and by animals.
           </p>
           <p className={styles.splitBody}>
             Name each limit once. Tell us what each ticket consumes. We do the

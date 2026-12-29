@@ -41,7 +41,7 @@ export function OccurrenceCard() {
       {/* Non-breaking hyphens keep the dish name on one line. */}
       <div className={styles.cardTitle}>Farm&#8209;to&#8209;Table Dinner</div>
 
-      <span className={styles.cardLabel}>Resource pools</span>
+      <span className={styles.cardLabel}>Limits</span>
       <div className={styles.pools}>
         {POOLS.map((pool) => (
           <div key={pool.name} className={styles.meterRow}>

@@ -80,7 +80,7 @@ export default function PrivacyPage() {
           </li>
           <li>
             Everything the merchant sets up in the app: events, schedules,
-            ticket types, capacity pools, questions to ask attendees,
+            ticket types, capacity limits, questions to ask attendees,
             notification settings, and the names they give paired check-in
             phones.
           </li>
